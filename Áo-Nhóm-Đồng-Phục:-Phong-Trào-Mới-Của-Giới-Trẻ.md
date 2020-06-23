@@ -1,4 +1,4 @@
-Ý nghĩa của áo nhóm không nằm ngoài sự gắn bó, đoàn kết không chỉ thể hiện qua những sở thích chung, những buổi đi chơi, sinh hoạt mà bằng sự đồng điệu về trang phục và chỉ có áo nhóm mới làm được điều đó. Một chiếc áo ý nghĩa là lí do để nó trở thành xu hướng được các bạn trẻ quan tâm hàng đầu hiện nay
+Ý nghĩa của [áo nhóm đồng phục](https://github.com/hongdaobici/dongphuc/wiki/%C3%81o-Nh%C3%B3m-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c:-Phong-Tr%C3%A0o-M%E1%BB%9Bi-C%E1%BB%A7a-Gi%E1%BB%9Bi-Tr%E1%BA%BB) không nằm ngoài sự gắn bó, đoàn kết không chỉ thể hiện qua những sở thích chung, những buổi đi chơi, sinh hoạt mà bằng sự đồng điệu về trang phục và chỉ có áo nhóm mới làm được điều đó. Một chiếc áo ý nghĩa là lí do để nó trở thành xu hướng được các bạn trẻ quan tâm hàng đầu hiện nay
 
 ## Sử dụng đồng phục nhóm để làm gì?
 Đồng phục nhóm được sử dụng với nhiều mục đích khác nhau tùy thuộc vào nhu cầu của từng người. Trong đó, chúng ta có thể nhắc đến một số mục đích sử dụng chính như sau:
