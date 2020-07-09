@@ -1,4 +1,4 @@
-Hệ thống siêu thị đòi hỏi sự chuyên nghiệp trong tất cả các khâu phục vụ, kể cả về hình ảnh đội ngũ nhân viên. Vậy nên, sử dụng đồng phục nhân viên siêu thị là điều cần thiết. Tham khảo ngay những chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!  
+Hệ thống siêu thị đòi hỏi sự chuyên nghiệp trong tất cả các khâu phục vụ, kể cả về hình ảnh đội ngũ nhân viên. Vậy nên, sử dụng [đồng phục nhân viên siêu thị](https://github.com/hongdaobici/dongphuc/wiki/%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Nh%C3%A2n-Vi%C3%AAn-Si%C3%AAu-Th%E1%BB%8B-V%C3%A0-Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-C%E1%BA%A7n-Bi%E1%BA%BFt) là điều cần thiết. Tham khảo ngay những chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!  
 
 ## Tại Sao Cần Trang Bị Đồng Phục Siêu Thị
 Chúng ta đều nhận thấy rằng siêu thị là trung tâm mua sắm với lượt khách ghé thăm và tập trung mỗi ngày vô cùng nhiều. Không chỉ thu hút khách bởi hàng hóa đa dạng, dịch vụ chuyên nghiệp mà ngay cả hình ảnh nhân viên cũng cần được chỉnh chu để góp phần tạo nên hình ảnh thương hiệu cho doanh nghiệp.
