@@ -1,4 +1,4 @@
-May đồng phục tạp dề quán trà sữa cần lưu ý những gì để mang về mẫu đồng phục đẹp. Tham khảo ngay những thông tin được cập nhật dưới đây bạn nhé!
+[May tạp dề quán trà sữa](https://github.com/hongdaobici/dongphuc/wiki/May-T%E1%BA%A1p-D%E1%BB%81-Qu%C3%A1n-Tr%C3%A0-S%E1%BB%AFa-V%C3%A0-Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) cần lưu ý những gì để mang về mẫu đồng phục đẹp. Tham khảo ngay những thông tin được cập nhật dưới đây bạn nhé!
 
 ## May Tạp Dề Quán Trà Sữa Có Quan Trọng
 Tạp dề đồng phục nói chung giúp tạo nên phong cách chuyên nghiệp và bảo vệ người mặc trong công việc. May tạp dề quán trà sữa sẽ mang lại những lợi ích cho thương hiệu như:
