@@ -1,4 +1,4 @@
-Lựa chọn đồng phục kỷ yếu như thế nào cho ngày chụp hình kỷ niệm là điều mà các tập thể luôn quan tâm. Đọc ngay những chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
+Lựa chọn [đồng phục kỷ yếu](https://github.com/hongdaobici/dongphuc/wiki/L%E1%BB%B1a-Ch%E1%BB%8Dn-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-K%E1%BB%B7-Y%E1%BA%BFu-Nh%C6%B0-Th%E1%BA%BF-N%C3%A0o) như thế nào cho ngày chụp hình kỷ niệm là điều mà các tập thể luôn quan tâm. Đọc ngay những chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
 
 ## Các Loại Đồng Phụp Chụp Kỷ Yếu Phổ Biến Nhất
 ✓ Trào lưu kỷ yếu xuất hiện và ngày càng trở nên quen thuộc với tất cả mọi người. Đây là một hình thức giúp lưu giữ tất cả những kỷ niệm, những giây phút tươi đẹp hay những khoảnh khắc đáng nhớ thông qua những bức hình.
